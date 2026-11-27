@@ -1,0 +1,19 @@
+# Credentials and local environment settings
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Installed packages and generated frontend build
+**/node_modules/
+frontend/dist/
+coverage/
+
+# Operating system files
+Thumbs.db
+.DS_Store
